@@ -1,0 +1,25 @@
+:root{--g:#14532d;--g2:#166534;--gl:#e8f3ec;--bg:#f3f4f6;--line:#e5e7eb;--tx:#1f2937}
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx);display:flex;min-height:100vh}
+aside{width:240px;background:var(--g);color:#fff;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;flex-shrink:0}
+.brand{font-size:1.3rem;font-weight:700;padding:22px;letter-spacing:1px}.brand.dark{color:var(--g);padding:0 0 4px}
+aside nav{flex:1}aside a{display:block;color:#d1fae5;text-decoration:none;padding:13px 22px}aside a i{width:22px}aside a:hover,aside a.on{background:var(--g2);color:#fff;border-left:4px solid #86efac}
+main{flex:1;min-width:0}header{background:#fff;padding:14px 24px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}header h1{font-size:1.2rem;margin:0;flex:1;color:var(--g)}.who{color:#6b7280;font-size:.85rem}.menu{display:none;border:0;background:none;font-size:1.3rem}
+section{padding:24px}.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:18px}.card h3{margin-top:0;color:var(--g)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:18px}
+.stat{background:#fff;border-radius:10px;padding:16px;border-left:5px solid var(--g);display:flex;flex-direction:column;position:relative}.stat i{position:absolute;right:14px;top:14px;opacity:.2;font-size:1.6rem}.stat b{font-size:1.8rem}.stat span{color:#6b7280;font-size:.85rem}
+.stat.g{border-color:#16a34a}.stat.o{border-color:#ea8a0c}.stat.r{border-color:#dc2626}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}.quick{display:grid;gap:10px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}th{background:var(--gl);color:var(--g);text-align:left}th,td{padding:10px;border-bottom:1px solid var(--line)}.tw{overflow-x:auto}
+.btn{display:inline-block;background:var(--g2);color:#fff;border:1px solid var(--g2);padding:9px 16px;border-radius:7px;cursor:pointer;text-decoration:none;font-size:.9rem}.btn:hover{background:var(--g)}
+.btn.ghost{background:#fff;color:var(--g2)}.btn.danger{background:#dc2626;border-color:#dc2626}.btn.sm{padding:5px 10px;font-size:.8rem}.btn.lg{padding:16px 28px;font-size:1.1rem;margin:6px}.btn:disabled{opacity:.4;cursor:not-allowed}
+.badge{padding:3px 10px;border-radius:99px;color:#fff;font-size:.78rem;font-weight:600}.green{background:#16a34a}.orange{background:#ea8a0c}.red{background:#dc2626}.gray{background:#6b7280}.blue{background:#2563eb}
+.bar,.filters{display:flex;gap:10px;align-items:center;margin-bottom:14px}.bar{justify-content:space-between;flex-wrap:wrap}.filters.wrap{flex-wrap:wrap}.inl{display:flex;gap:6px;align-items:center;font-size:.85rem}
+input,select{padding:9px;border:1px solid #d1d5db;border-radius:7px;font:inherit;width:100%}.filters input,.filters select{width:auto}
+.act{display:flex;gap:5px}.act form{margin:0}.alert{background:var(--gl);border:1px solid #86efac;color:var(--g);padding:11px 14px;border-radius:8px;margin-bottom:16px}.alert.err{background:#fee2e2;border-color:#fca5a5;color:#991b1b}.muted{color:#6b7280}
+dialog{border:0;border-radius:12px;padding:22px;width:min(560px,94vw)}dialog::backdrop{background:#0006}.form label{display:block;font-size:.85rem;margin-bottom:10px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.end{display:flex;justify-content:flex-end;gap:8px}
+.days{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.days label{display:flex;gap:4px;align-items:center;margin:0}.days input{width:auto}
+.center{text-align:center}.clock{font-size:3rem;font-weight:700;color:var(--g)}
+body.login{justify-content:center;align-items:center;background:linear-gradient(135deg,var(--g),#052e16)}.loginbox{width:min(380px,92vw);padding:30px}.loginbox label{display:block;margin:12px 0;font-size:.85rem}.loginbox .btn{width:100%}
+.sign{display:flex;justify-content:space-around;margin-top:60px}.sign div{border-top:1px solid #000;padding-top:6px;min-width:200px;text-align:center}
+@media(max-width:800px){aside{position:fixed;left:-250px;z-index:9;transition:.2s}aside.open{left:0}.menu{display:block}.two{grid-template-columns:1fr}section{padding:14px}}
+@media print{aside,header,.noprint,.alert{display:none!important}body{background:#fff}section{padding:0}.card{border:0}.badge{color:#000;background:none!important;border:1px solid #999}}
